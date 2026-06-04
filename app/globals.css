@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+@import "tailwindcss";
+
+:root {
+  --background: #f9f9f9;
+  --on-background: #1b1b1b;
+  --surface: #f9f9f9;
+  --surface-container: #eeeeee;
+  --surface-container-low: #f3f3f3;
+  --surface-container-high: #e8e8e8;
+  --surface-container-lowest: #ffffff;
+  --surface-variant: #e2e2e2;
+  --on-surface: #1b1b1b;
+  --on-surface-variant: #484831;
+  --primary: #626200;
+  --on-primary: #ffffff;
+  --primary-container: #ffff00;
+  --on-primary-container: #757500;
+  --primary-fixed: #eaea00;
+  --primary-fixed-dim: #cdcd00;
+  --secondary: #a900a9;
+  --on-secondary: #ffffff;
+  --secondary-container: #fe00fe;
+  --on-secondary-container: #500050;
+  --secondary-fixed: #ffd7f5;
+  --on-secondary-fixed: #380038;
+  --tertiary: #006a6a;
+  --on-tertiary: #ffffff;
+  --tertiary-container: #d5fffe;
+  --on-tertiary-container: #007e7e;
+  --tertiary-fixed: #00fbfb;
+  --error: #ba1a1a;
+  --error-container: #ffdad6;
+  --outline: #79785f;
+  --outline-variant: #cac8aa;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  background: var(--background);
+  color: var(--on-background);
+  font-family: 'Hanken Grotesk', sans-serif;
+  overflow-x: hidden;
+}
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-smoothing: antialiased;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.neobrutal-shadow { box-shadow: 6px 6px 0px 0px rgba(0,0,0,1); }
+.neobrutal-shadow-lg { box-shadow: 8px 8px 0px 0px rgba(0,0,0,1); }
+.neobrutal-shadow-sm { box-shadow: 4px 4px 0px 0px rgba(0,0,0,1); }
+
+.graph-paper {
+  background-image: radial-gradient(#1b1b1b 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.hover-lift:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0px 0px rgba(0,0,0,1);
+}
+
+.active-press:active {
+  transform: translate(4px, 4px);
+  box-shadow: none !important;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+.shake { animation: shake 0.3s ease-in-out 0s 2; }
